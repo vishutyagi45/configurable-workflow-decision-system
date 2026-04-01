@@ -1,0 +1,20 @@
+{
+ "loan_approval": {
+  "rules": [
+   {
+    "name": "age_check",
+    "field": "age",
+    "operator": ">=",
+    "value": 21
+   },
+   {
+    "name": "salary_check",
+    "field": "salary",
+    "operator": ">=",
+    "value": 30000
+   }
+  ],
+  "success_state": "APPROVED",
+  "failure_state": "REJECTED"
+ }
+}
